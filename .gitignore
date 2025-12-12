@@ -1,0 +1,40 @@
+# ---- Visual Studio 기본 제외 ----
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ---- 빌드 결과물 ----
+Debug/
+Release/
+x64/
+x86/
+bin/
+obj/
+out/
+
+# ---- 임시 파일 ----
+*.log
+*.tlog
+*.tmp
+*.cache
+*.pdb
+*.ipch
+
+# ---- 프로젝트 자동 생성 ----
+*.VC.db
+*.VC.opendb
+
+# ---- 기타 ----
+*.exe
+*.dll
+*.lib
+*.exp
+
+# ---- CMake 사용 시 ----
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
